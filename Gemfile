@@ -8,7 +8,7 @@ gem "bundler", ">= 2.2", "< 3.0"
 gem "database_cleaner", "~> 2.0"
 gem "rake", ">= 10.0"
 gem "rspec", "~> 3.0"
-gem "rspec-sqlimit", "~> 0.0.5"
+gem "rspec-sqlimit", "~> 1.0"
 gem "simplecov", "~> 0.16"
 
 group :development, :test do
